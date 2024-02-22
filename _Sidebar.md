@@ -1,1 +1,1 @@
-Sección de Procedimientos
+Procedimientos
